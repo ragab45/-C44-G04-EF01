@@ -9,6 +9,9 @@ using System.Threading.Tasks;
 
 namespace Assemente.iti
 {
+    #region instructor 
+
+   
     [Table("Instructors")]
     public class Instructor
     {
@@ -36,5 +39,6 @@ namespace Assemente.iti
         [Column("Dept_ID")]
         public int? Dept_ID { get; set; }
     }
+    #endregion
 
 }

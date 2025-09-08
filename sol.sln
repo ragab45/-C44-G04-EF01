@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assemente", "Assemente\Assemente.csproj", "{79D40FF1-F2E6-4E9A-A17F-5EF2CBF181C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo", "Demo\Demo.csproj", "{8BE3B91C-FE49-4216-B32D-86BC5969E229}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79D40FF1-F2E6-4E9A-A17F-5EF2CBF181C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79D40FF1-F2E6-4E9A-A17F-5EF2CBF181C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79D40FF1-F2E6-4E9A-A17F-5EF2CBF181C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79D40FF1-F2E6-4E9A-A17F-5EF2CBF181C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BE3B91C-FE49-4216-B32D-86BC5969E229}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BE3B91C-FE49-4216-B32D-86BC5969E229}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BE3B91C-FE49-4216-B32D-86BC5969E229}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BE3B91C-FE49-4216-B32D-86BC5969E229}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC834CC5-83CC-4E64-B5BE-33FC64E4EBC5}
+	EndGlobalSection
+EndGlobal

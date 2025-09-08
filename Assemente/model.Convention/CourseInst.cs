@@ -6,6 +6,9 @@ using System.Threading.Tasks;
 
 namespace Assemente.iti
 {
+    #region CourseInst
+
+    
     public class CourseInst
     {
         public int ID { get; set; }            // surrogate PK
@@ -13,4 +16,5 @@ namespace Assemente.iti
         public int? Course_ID { get; set; }
         public int? evaluate { get; set; }
     }
+    #endregion
 }

@@ -6,6 +6,9 @@ using System.Threading.Tasks;
 
 namespace Assemente.iti
 {
+    #region Department
+
+    
     public class Department
     {
         public int ID { get; set; }
@@ -13,4 +16,5 @@ namespace Assemente.iti
         public int? Ins_ID { get; set; }
         public DateTime? HiringDate { get; set; }
     }
+    #endregion
 }

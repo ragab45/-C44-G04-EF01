@@ -6,6 +6,9 @@ using System.Threading.Tasks;
 
 namespace Assemente.iti
 {
+    #region course
+
+    
     public class Course
     {
         public int ID { get; set; }
@@ -14,5 +17,6 @@ namespace Assemente.iti
         public string? Description { get; set; }
         public int? Top_ID { get; set; }
     }
+    #endregion
 
 }
